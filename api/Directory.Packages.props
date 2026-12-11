@@ -1,0 +1,67 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageVersionOverrideEnabled>false</CentralPackageVersionOverrideEnabled>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageVersion Include="AlibabaCloud.SDK.Dysmsapi20170525" Version="5.1.0" />
+    <PackageVersion Include="AlibabaCloud.SDK.Dyvmsapi20170525" Version="5.5.0" />
+    <PackageVersion Include="Asp.Versioning.Mvc" Version="10.2.1" />
+    <PackageVersion Include="Asp.Versioning.Mvc.ApiExplorer" Version="10.2.1" />
+    <PackageVersion Include="AWSSDK.S3" Version="4.1.4.3" />
+    <PackageVersion Include="BouncyCastle.Cryptography" Version="2.7.0" />
+    <PackageVersion Include="Confluent.Kafka" Version="2.16.0" />
+    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.SignalR.StackExchangeRedis" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Data.Sqlite.Core" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.FileProviders.Embedded" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Identity.Core" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.25.0" />
+    <PackageVersion Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.25.0" />
+    <PackageVersion Include="Microsoft.IdentityModel.Tokens" Version="8.25.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.StackExchangeRedis" Version="1.21.0-beta.1" />
+    <PackageVersion Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.21.0-beta.1" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
+    <PackageVersion Include="Fido2" Version="4.3.3" />
+    <PackageVersion Include="MailKit" Version="5.1.0" />
+    <PackageVersion Include="MessagePack" Version="4.1.1" />
+    <PackageVersion Include="Quartz.Extensions.DependencyInjection" Version="4.9.2" />
+    <PackageVersion Include="Quartz.Serialization.Newtonsoft" Version="4.9.2" />
+    <PackageVersion Include="RabbitMQ.Client" Version="7.3.0" />
+    <PackageVersion Include="RocketMQ.Client" Version="5.2.1" />
+    <PackageVersion Include="Mapster" Version="10.0.14" />
+    <PackageVersion Include="Serilog.AspNetCore" Version="11.0.1" />
+    <PackageVersion Include="Serilog.Enrichers.Environment" Version="3.0.1" />
+    <PackageVersion Include="Serilog.Formatting.Compact" Version="3.1.0" />
+    <PackageVersion Include="Serilog.Sinks.Async" Version="2.2.0" />
+    <PackageVersion Include="Scriban" Version="7.6.1" />
+    <PackageVersion Include="SQLitePCLRaw.bundle_sqlite3" Version="2.1.11" />
+    <PackageVersion Include="SQLitePCLRaw.bundle_winsqlite3" Version="2.1.11" />
+    <PackageVersion Include="SqlSugarCoreNoDrive" Version="5.1.4.222" />
+    <PackageVersion Include="StackExchange.Redis" Version="3.5.0" />
+    <PackageVersion Include="Swashbuckle.AspNetCore.Swagger" Version="11.0.1" />
+    <PackageVersion Include="Swashbuckle.AspNetCore.SwaggerGen" Version="11.0.1" />
+    <PackageVersion Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
+    <PackageVersion Include="TencentCloudSDK.Sms" Version="3.0.1551" />
+    <PackageVersion Include="TencentCloudSDK.Vms" Version="3.0.1551" />
+    <PackageVersion Include="Volo.Abp.Core" Version="11.0.1" />
+    <PackageVersion Include="Volo.Abp.Localization" Version="11.0.1" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+  </ItemGroup>
+
+  <!-- 业务系统包版本入口。基座仓不修改本节点，业务仓统一维护 Directory.Packages.business.props。 -->
+  <Import Project="Directory.Packages.business.props" Condition="Exists('Directory.Packages.business.props')" />
+</Project>
